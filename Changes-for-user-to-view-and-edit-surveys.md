@@ -17,3 +17,11 @@ This lists the changes made to fix the location, survey, and survey edit pages.
    client/src/SurveyEntry/SurveyEntry.jsx and
    client/src/SurveyEntry/surveyEntryEdit.jsx to display categories of debris
    for old surveys that have been renamed.
+7. Added editMDSData() in client/src/SurveyEntry/surveyEntryEdit.jsx for
+   editing micro debris.
+8. Edited surveys.update in server_modules/mongoose.js so converts fresh and
+   weathered values for debris from string to decimal if needed, so the total
+   trash stored in the collection yeartotals is not a bunch of numbers
+   concatenated, but rather added arithmetically.
+9. Added check in getStats() in client/src/Location/Location.jsx to not include
+   micro debris as part of pie chart on location page.
