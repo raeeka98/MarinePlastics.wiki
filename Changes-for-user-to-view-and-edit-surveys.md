@@ -1,0 +1,19 @@
+### Changes for user to view and edit surveys
+This lists the changes made to fix the location, survey, and survey edit pages.
+
+1. Edited sumTotals(surveys, type) in client/src/_helpers/ChartHelpers.js to be
+   able to calculate total micro debris.
+2. Edited all methods in client/src/Location/Charts.jsx and added new method
+   showBarData() to show a bar chart for micro debris data.
+3. Edited all methods in client/src/SurveyEntry/SurveyCharts.jsx and added new
+   method showBarData() to show a bar chart for micro debris data.
+4. Added information on micro debris to display on survey page by modifying
+   render() in client/src/SurveyEntry/SurveyEntry.jsx.
+5. Added information on micro debris to display but not yet edit on survey edit
+   page by modifying constructor(props), save(), and render().
+6. Added allDebrisInfo, allDebrisInfoID, allDebrisNames,
+   getAllDebrisNameById(), getAllDebrisID(debrisName), and getAllDebrisMap() to
+   client/src/NewSurveyForm/debrisInfo.js, and import getAllDebrisMap into
+   client/src/SurveyEntry/SurveyEntry.jsx and
+   client/src/SurveyEntry/surveyEntryEdit.jsx to display categories of debris
+   for old surveys that have been renamed.
