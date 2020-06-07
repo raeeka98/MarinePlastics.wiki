@@ -4,3 +4,4 @@ The following page describes the different files.
 
 The following pages describe the different changes made to the website during the winter and spring of 2020.
 * [How to : Add Download](https://github.com/raeeka98/MarinePlastics/wiki/How-to-:-Add-Download-Link)
+* [How to : Update Datasheet](https://github.com/raeeka98/MarinePlastics/wiki/How-to-:-Update-Datasheet)
