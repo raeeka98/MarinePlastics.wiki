@@ -7,3 +7,4 @@ The following pages describe the different changes made to the website during th
 * [How to : Update Datasheet](https://github.com/raeeka98/MarinePlastics/wiki/How-to-:-Update-Datasheet)
 * [How to : Update Survey](https://github.com/raeeka98/MarinePlastics/wiki/How-to-:-Update-Survey)
 * [Micro Debris Changes](https://github.com/raeeka98/MarinePlastics/wiki/Micro-Debris-Changes)
+* [Changes for user to view and edit surveys](https://github.com/raeeka98/MarinePlastics/wiki/Changes-for-user-to-view-and-edit-surveys)
